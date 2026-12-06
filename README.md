@@ -61,7 +61,25 @@ Compare the original, opened, and closed images.
 
 ## Program
 
+```python
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+# Create a blank image
+image = np.zeros((500, 500, 3), dtype=np.uint8)
+# Add text on the image using cv2.putText
+font = cv2.FONT_HERSHEY_SIMPLEX
+cv2.putText(image, 'Open and Close', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+```
 
+```python
+# Create a simple square kernel (3x3)
+kernel = np.ones((3, 3), np.uint8)
+# Display the input image
+plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB for displaying
+plt.title("Input Image with Text")
+plt.axis('off')
+```
 
 
 ## Output
