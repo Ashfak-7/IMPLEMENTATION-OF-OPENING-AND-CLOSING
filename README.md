@@ -81,6 +81,23 @@ plt.title("Input Image with Text")
 plt.axis('off')
 ```
 
+```python
+# Opening is erosion followed by dilation
+opened_image = cv2.morphologyEx(image, cv2.MORPH_OPEN, kernel)
+# Display the result of Opening
+plt.imshow(cv2.cvtColor(opened_image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB
+plt.title("Opening Operation")
+plt.axis('off')
+```
+
+```python
+# Closing is dilation followed by erosion
+closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
+# Display the result of closing
+plt.imshow(cv2.cvtColor(closed_image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB
+plt.title("Closing Operation")
+plt.axis('off')
+```
 
 ## Output
 
@@ -88,6 +105,10 @@ plt.axis('off')
 
 - The input image is displayed.
 - The image serves as the source for morphological processing.
+
+
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/bf05c226-85c3-4572-b0f3-63f934bf91cc" />
+
 
 ### Opening Operation
 
@@ -97,6 +118,9 @@ plt.axis('off')
 - Thin protrusions and isolated pixels are eliminated.
 - Object boundaries become smoother.
 
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/e475a6b0-8a54-440e-a63f-cc9f123dfbb5" />
+
+
 ### Closing Operation
 
 - Original image is displayed.
@@ -104,6 +128,10 @@ plt.axis('off')
 - Small holes and gaps inside objects are filled.
 - Broken regions are connected.
 - Object boundaries become more continuous.
+
+
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/54228b47-630c-4adf-929b-377b007199ab" />
+
 
 ## Applications
 
